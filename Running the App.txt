@@ -1,0 +1,9 @@
+Running the App
+Start MSSQL Server.
+
+Edit app.py with your MSSQL connection string.
+
+Run:
+
+python app.py
+Open browser: http://127.0.0.1:5000

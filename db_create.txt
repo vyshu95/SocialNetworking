@@ -1,0 +1,30 @@
+CREATE DATABASE socialdb;
+USE socialdb;
+
+CREATE TABLE users (
+    id INT PRIMARY KEY IDENTITY,
+    username VARCHAR(50),
+    password VARCHAR(50),
+    designation VARCHAR(100)
+);
+
+CREATE TABLE images (
+    id INT PRIMARY KEY IDENTITY,
+    user_id INT,
+    filename VARCHAR(200),
+    visibility VARCHAR(10)
+);
+
+CREATE TABLE messages (
+    id INT PRIMARY KEY IDENTITY,
+    sender_id INT,
+    recipient_id INT,
+    message VARCHAR(500)
+);
+
+-- Add sample users
+INSERT INTO users (username, password, designation)
+VALUES 
+('admin1', 'pass123', 'AdminTech-Network Engineer'),
+('dev1', 'pass123', 'Tech - Software Developer'),
+('user1', 'pass123', 'Clerk');

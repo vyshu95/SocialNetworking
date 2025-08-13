@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome, Role: {{ role }}</h2>
+<a href="/upload">Upload Image</a> | <a href="/chat">Chat</a> | <a href="/">Logout</a>
+<h3>Public Images</h3>
+{% for img in images %}
+    <div>
+        <img src="/static/uploads/{{ img[1] }}" width="200"><br>
+        Visibility: {{ img[2] }}
+    </div>
+{% endfor %}
+</body>
+</html>

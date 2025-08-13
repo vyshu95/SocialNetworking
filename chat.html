@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Private Chat</h2>
+<form method="post">
+    Send to:
+    <select name="recipient">
+        {% for u in users %}
+        <option value="{{ u[0] }}">{{ u[1] }}</option>
+        {% endfor %}
+    </select><br><br>
+    Message: <input type="text" name="message"><br><br>
+    <input type="submit" value="Send">
+</form>
+
+<h3>Messages Received</h3>
+{% for msg in messages %}
+    <p><b>{{ msg[1] }}:</b> {{ msg[0] }}</p>
+{% endfor %}
+</body>
+</html>
